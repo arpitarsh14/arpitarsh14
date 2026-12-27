@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="22" role="img" aria-label="Email: arpitarsh14@gmail.com">
+  <title>Email: arpitarsh14@gmail.com</title>
+  <clipPath id="r"><rect width="196" height="22" rx="4" fill="#fff"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="44" height="22" fill="#2d333b"/>
+    <rect x="44" width="152" height="22" fill="#1B365D"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Segoe UI,DejaVu Sans,Arial,sans-serif" font-size="11">
+    <text x="22" y="15" font-weight="600">Email</text>
+    <text x="120" y="15" font-weight="500">arpitarsh14@gmail.com</text>
+  </g>
+</svg>

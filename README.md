@@ -4,11 +4,11 @@
 
 **Open to Relocation: California &nbsp;|&nbsp; Remote (US)**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-arpit--sharma-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arpit-sharma-91455384)
-[![Email](https://img.shields.io/badge/Email-arpitarsh14%40gmail.com-1B365D?style=flat-square&logo=gmail&logoColor=white)](mailto:arpitarsh14@gmail.com)
-![CEH v11](https://img.shields.io/badge/CEH%20v11-EC--Council-2E7D32?style=flat-square)
-![AZ-500](https://img.shields.io/badge/AZ--500-Microsoft%20Azure%20Security-0078D4?style=flat-square)
-![ISC2 CC](https://img.shields.io/badge/CC-ISC2-4B5563?style=flat-square)
+[![LinkedIn](https://raw.githubusercontent.com/arpitarsh14/arpitarsh14/main/assets/badge-linkedin.svg)](https://www.linkedin.com/in/arpit-sharma-91455384)
+[![Email](https://raw.githubusercontent.com/arpitarsh14/arpitarsh14/main/assets/badge-email.svg)](mailto:arpitarsh14@gmail.com)
+![CEH v11](https://raw.githubusercontent.com/arpitarsh14/arpitarsh14/main/assets/badge-ceh.svg)
+![AZ-500](https://raw.githubusercontent.com/arpitarsh14/arpitarsh14/main/assets/badge-az500.svg)
+![ISC2 CC](https://raw.githubusercontent.com/arpitarsh14/arpitarsh14/main/assets/badge-cc.svg)
 
 ---
 
